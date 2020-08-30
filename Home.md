@@ -1,1 +1,2 @@
-Welcome to the learnjoy_fc_workspace wiki!
+learnjoyFCチームの情報共有の場所です。
+共有物やルールなど都度追加していくところです
