@@ -13,8 +13,8 @@ feature/作業者の名前/issues_ナンバー
 ```
 feature/torishima/issues_123
 ```
-
-##### 上記運用ルールで開発していく
 ### Git frow　参考
 ### 以下資料
 - https://qiita.com/KosukeSone/items/514dd24828b485c69a05
+
+### 随時更新
