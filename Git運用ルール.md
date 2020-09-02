@@ -1,5 +1,3 @@
-##### Git frow　参考
-
 ## master 
 - プロダクトとしてリリースするためのブランチ。リリースしたらタグ付けする。
 ## develop
@@ -17,5 +15,6 @@ feature/torishima/issues_123
 ```
 
 ##### 上記運用ルールで開発していく
-以下資料
+### Git frow　参考
+### 以下資料
 - https://qiita.com/KosukeSone/items/514dd24828b485c69a05
