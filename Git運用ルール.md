@@ -10,3 +10,6 @@
 ##### 上記運用ルールで開発していく
 以下資料
 - https://qiita.com/KosukeSone/items/514dd24828b485c69a05
+##### ブランチ命名規則
+書き命名規則に従い作業を行う
+- feature/作業者の名前/lssuesナンバー
