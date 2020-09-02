@@ -8,9 +8,9 @@
 - 機能の追加。 develop から分岐し、 develop にマージする。
 ## ブランチ命名規則
 書き命名規則に従い作業を行う
-- feature/作業者の名前/lssues_ナンバー
+- feature/作業者の名前/issues_ナンバー
 例
-- feature/torishima/lssues_123
+- feature/torishima/issues_123
 
 ##### 上記運用ルールで開発していく
 以下資料
