@@ -22,16 +22,16 @@ feature/torishima/issues_123
 注意！：僕が試した方法ですが、やり方は他にもあるので、ご参考程度に。
 
 1, "git branch -r"　でリモートにあるリポジトリを確認
-(origin/HEAD -> master
+- (origin/HEAD -> master
  origin/development
  origin/master)
 
 2, "git checkout -b ローカルでのブランチ名 リモートブランチ"
-（例：developブランチをdevelop（ローカルでのブランチ名）でクローンするなら、
+- （例：developブランチをdevelop（ローカルでのブランチ名）でクローンするなら、
 　　git checkout -b develop origin/development"）
 
-参照：https://qiita.com/shim0mura/items/85aa7fc762112189bd73
+- 参照：https://qiita.com/shim0mura/items/85aa7fc762112189bd73
 
 ## リモートのfeatureブランチを削除した後、ローカルのfeatureブランチの対応について
-Q, featureブランチをdevelopブランチにマージした後、削除しました。しかし、ローカルのfeatureブランチはどうすれば？
-A, 手動で削除してください。
+- Q, featureブランチをdevelopブランチにマージした後、削除しました。しかし、ローカルのfeatureブランチはどうすれば？
+- A, 手動で削除してください。
